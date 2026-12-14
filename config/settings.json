@@ -1,0 +1,17 @@
+{
+  "model_repo": "Lightricks/LTX-2.5",
+  "official_code_repo": "https://github.com/Lightricks/LTX-2.git",
+  "pipeline_module": "ltx_pipelines.distilled",
+  "resolution": {
+    "width": 1280,
+    "height": 720
+  },
+  "fps": 24,
+  "target_seconds": 15,
+  "num_frames": 361,
+  "image_conditioning_strength": 1.0,
+  "native_audio": true,
+  "quantization": "fp8-cast",
+  "offload": "cpu",
+  "skip_completed": true
+}

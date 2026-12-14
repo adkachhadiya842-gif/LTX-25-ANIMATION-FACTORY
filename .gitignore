@@ -1,0 +1,7 @@
+output/
+models/
+.cache/
+__pycache__/
+*.pyc
+.env
+*.log

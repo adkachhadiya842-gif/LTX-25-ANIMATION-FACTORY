@@ -1,0 +1,15 @@
+{
+  "style": "2D animated documentary; preserve the supplied character-sheet design",
+  "characters": [
+    {
+      "id": "CH-001",
+      "name": "Inspector Sharma",
+      "reference_sheet": "character_sheet.png",
+      "identity_rules": [
+        "Keep face shape, hairstyle, costume colors and age consistent.",
+        "Do not redesign the character.",
+        "Use scene image as the primary composition reference."
+      ]
+    }
+  ]
+}

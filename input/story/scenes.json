@@ -1,15 +1,52 @@
+
 {
-  "project_title": "My Documentary",
+  "project_title": "REKO DIQ - Gold, Attack and RAW Allegations",
   "language": "Hindi",
   "scenes": [
     {
       "scene_id": "scene_001",
       "image": "scene_001.png",
-      "story": "यहाँ scene 001 की कहानी / narration लिखें।",
-      "animation_prompt": "Animate only the visible elements in the supplied image. Subtle natural character motion, blinking, breathing, restrained hand movement, slow cinematic camera push-in. Preserve the exact 2D illustration style, character identity, clothing, composition and background.",
-      "audio_prompt": "Subtle room tone, gentle paper movement and restrained suspense ambience. No loud music.",
-      "spoken_text": "",
+      "story": "बलूचिस्तान के सूखे रेगिस्तान में एक ऐसी जगह है, जिसके नीचे छिपी दौलत पाकिस्तान की अर्थव्यवस्था की तस्वीर बदल सकती है।",
+      "animation_prompt": "Animate only the visible elements in the supplied image. Create a slow cinematic aerial forward glide over the Chagai desert in Balochistan, Pakistan. Gradually descend toward the distant rocky mountains. Add subtle natural movement to drifting desert dust, distant clouds and atmospheric heat shimmer. Maintain smooth parallax between foreground rocks, middle-ground desert and distant mountains. Preserve the exact 2D illustration style, original landscape composition, colors and visual details. Do not generate new objects, buildings or characters. No sudden camera movement. Continuous cinematic motion throughout 8 seconds.",
+      "audio_prompt": "Subtle desert wind ambience, gentle atmospheric air movement and deep restrained cinematic suspense ambience. Gradually introduce a low mysterious cinematic drone. No dialogue, no loud music, no artificial sound effects.",
+      "spoken_text": "बलूचिस्तान के सूखे रेगिस्तान में एक ऐसी जगह है, जिसके नीचे छिपी दौलत पाकिस्तान की अर्थव्यवस्था की तस्वीर बदल सकती है।",
       "seed": 101
+    },
+    {
+      "scene_id": "scene_002",
+      "image": "scene_002.png",
+      "story": "इस जगह का नाम है—रेको डिक। यहां तांबे और सोने का विशाल भंडार मौजूद है, और इसी वजह से यह परियोजना पाकिस्तान के सबसे बड़े खनिज सपनों में से एक बन गई।",
+      "animation_prompt": "Animate only the visible elements in the supplied image. Begin with a smooth cinematic camera push toward the Reko Diq desert surface, then gradually reveal the underground geological cross-section. Move the camera downward through the existing geological layers using smooth 2D parallax. Animate the visible copper and gold mineral veins with subtle flowing highlights and gentle glowing reflections. Add tiny drifting underground dust particles. Keep every geological layer in its original position and preserve the exact 2D illustration style, composition, colors and mineral shapes. Do not create additional deposits, labels or objects. Avoid a static infographic appearance. Continuous smooth cinematic animation for 8 seconds.",
+      "audio_prompt": "Soft desert wind transitioning into a deep underground atmospheric rumble. Add subtle geological whoosh during the ground reveal, delicate mineral shimmer sounds and restrained cinematic mystery ambience. No explosions, no loud industrial sounds, no dialogue.",
+      "spoken_text": "इस जगह का नाम है—रेको डिक। यहां तांबे और सोने का विशाल भंडार मौजूद है, और इसी वजह से यह परियोजना पाकिस्तान के सबसे बड़े खनिज सपनों में से एक बन गई।",
+      "seed": 102
+    },
+    {
+      "scene_id": "scene_003",
+      "image": "scene_003.png",
+      "story": "लेकिन दिसंबर 2026 में यह खदान अचानक अंतरराष्ट्रीय सुर्खियों में आ गई। परियोजना के कैंप पर हुए हमले ने सुरक्षा व्यवस्था, विदेशी निवेश और पाकिस्तान की आंतरिक स्थिरता पर गंभीर सवाल खड़े कर दिए।",
+      "animation_prompt": "Animate only the visible elements in the supplied image. Create a slow lateral cinematic tracking movement across the Reko Diq mining camp in Chagai, Balochistan, Pakistan. Gradually push toward the existing group of local mine workers. Animate the workers with subtle natural blinking, breathing, restrained head turns and concerned facial expressions. One worker slightly turns toward another while another pauses and looks toward the distant camp buildings. Preserve the exact CH-004 character identities, faces, clothing, helmets, body proportions and positions. Animate only existing environmental elements such as drifting desert dust and subtle distant vehicle movement. Keep the mining camp composition unchanged. Do not show attackers, weapons, explosions, injuries or any invented attack sequence. Preserve the bottom-left date overlay exactly as shown in the supplied image: DECEMBER 2026 • CHAGAI, BALOCHISTAN, PAKISTAN. Continuous natural cinematic movement for 8 seconds.",
+      "audio_prompt": "Subtle desert wind, distant mining camp ambience, faint industrial machinery hum and restrained suspense music. Add a gentle low cinematic impact when the narration mentions the attack, without any explosion or gunfire sound. Keep the atmosphere serious and investigative. No dialogue from background characters.",
+      "spoken_text": "लेकिन दिसंबर 2026 में यह खदान अचानक अंतरराष्ट्रीय सुर्खियों में आ गई। परियोजना के कैंप पर हुए हमले ने सुरक्षा व्यवस्था, विदेशी निवेश और पाकिस्तान की आंतरिक स्थिरता पर गंभीर सवाल खड़े कर दिए।",
+      "seed": 103
+    },
+    {
+      "scene_id": "scene_004",
+      "image": "scene_004.png",
+      "story": "इसके बाद पाकिस्तान के Interior Minister मोहसिन नकवी ने एक बड़ा आरोप लगाया। उनका दावा था कि भारत की खुफिया एजेंसी RAW इस हमले के पीछे थी।",
+      "animation_prompt": "Animate only the visible elements in the supplied image. Create a slow cinematic camera push-in toward Mohsin Naqvi during the formal government press briefing in Islamabad, Pakistan. Preserve the exact CH-001 real-person character identity, facial likeness, hairstyle, skin tone, clothing and body proportions from the supplied image. Add subtle natural blinking, gentle breathing, restrained head movement and small official speaking gestures. Animate the mouth naturally as if speaking, without inventing exact lip-sync or changing the person's expression dramatically. Keep microphones and press conference furniture in their original positions. Add very subtle movement to existing out-of-focus press cameras in the background. Preserve the exact original 2D animation style and composition. Do not add text, logos, subtitles, documents or new people. Continuous smooth cinematic movement for 8 seconds.",
+      "audio_prompt": "Subtle government press room ambience, faint camera shutter sounds, quiet microphone room tone and restrained low political suspense music. Add a subtle cinematic emphasis when the narration mentions RAW. No crowd noise, no applause, no invented spoken dialogue from the animated character.",
+      "spoken_text": "इसके बाद पाकिस्तान के Interior Minister मोहसिन नकवी ने एक बड़ा आरोप लगाया। उनका दावा था कि भारत की खुफिया एजेंसी RAW इस हमले के पीछे थी।",
+      "seed": 104
+    },
+    {
+      "scene_id": "scene_005",
+      "image": "scene_005.png",
+      "story": "भारत ने इस आरोप को सिरे से खारिज कर दिया। तो क्या यह वास्तव में किसी विदेशी खुफिया एजेंसी का ऑपरेशन था?",
+      "animation_prompt": "Animate only the visible elements in the supplied image. Create a gentle cinematic camera push-in toward the generic Indian Ministry of External Affairs spokesperson during the formal press briefing in New Delhi, India. Preserve the exact CH-005 character identity, facial features, hairstyle, clothing and body proportions from the supplied image. Add subtle natural blinking, breathing, restrained head movement and minimal professional hand gestures. Use natural speaking-mouth movement without generating fabricated dialogue or inaccurate lip-sync. Add very subtle motion to existing out-of-focus press cameras and microphones. Keep the diplomatic briefing room composition unchanged. Preserve the exact 2D illustration style, original lighting and background. Do not add real-person likenesses, government logos, text, subtitles or new objects. End with a gentle cinematic camera pullback that creates a sense of unresolved mystery. Continuous smooth movement for 8 seconds.",
+      "audio_prompt": "Quiet formal press room ambience, subtle microphone room tone, faint camera movement and restrained cinematic suspense ambience. Gradually introduce a low mysterious musical tone toward the final question. No dialogue from background characters, no applause and no loud music.",
+      "spoken_text": "भारत ने इस आरोप को सिरे से खारिज कर दिया। तो क्या यह वास्तव में किसी विदेशी खुफिया एजेंसी का ऑपरेशन था?",
+      "seed": 105
     }
   ]
 }
